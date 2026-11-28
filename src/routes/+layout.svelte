@@ -27,6 +27,10 @@
                     <li><a href="/" class:active={page.url.pathname==='/'}>Inicio</a></li>
                     <li><a href="/Descargas" class:active={page.url.pathname==='/Descargas'}>Descargas</a></li>
                     <li><a href="/Donar" class:active={page.url.pathname==='/Donar'}>Donar</a></li>
+                    <li><a href="/Nosotros" class:active={page.url.pathname==='/Nosotros'}>Nosotros</a></li>
+                    <li><a href="/Servicios" class:active={page.url.pathname==='/Servicios'}>Servicios</a></li>
+                    <li><a href="/Proyectos" class:active={page.url.pathname==='/Proyectos'}>Proyectos</a></li>
+                    <li><a href="/Contacto" class:active={page.url.pathname==='/Contacto'}>Contacto</a></li>
                     
                 </ul>
             </nav>
